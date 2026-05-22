@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RotaZeka.Application/RotaZeka.Application.csproj" />
+  <Project Path="RotaZeka.Domain/RotaZeka.Domain.csproj" />
+  <Project Path="RotaZeka.Infrastructure/RotaZeka.Infrastructure.csproj" />
+  <Project Path="RotaZeka.WebAPI/RotaZeka.WebAPI.csproj" />
+</Solution>

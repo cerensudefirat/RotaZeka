@@ -1,0 +1,101 @@
+﻿ID,Mekan Adi,Sehir,Kategori,Etiketler,Enlem,Boylam,Ortalama Ucret,Ziyaret Suresi
+1,Levent Vadisi Seyir Terası,Malatya,Doğa,"manzaralı, yüksek, sessiz, fotoğrafçılık, kanyon, nefes kesici, macera",38.3562,37.9765,Düşük,60 dakika
+2,Malatya Şire Pazarı,Malatya,Alışveriş,"otantik, kalabalık, yerel lezzet, kayısı, hediyelik, hareketli, pazar",38.3505,38.3082,Orta,45 dakika
+3,Günpınar Şelalesi,Malatya,Doğa,"serin, sulak, doğa yürüyüşü, piknik, dinlendirici, aileye uygun, şelale",38.6254,37.5268,Düşük,120 dakika
+4,Kernek Şelale Parkı,Malatya,Eğlence,"merkezi, serin, akşam gezmesi, sosyal, yapay şelale, ışıklı, park",38.3431,38.3129,Ücretsiz,30 dakika
+5,Arslantepe Höyüğü,Malatya,Tarih,"tarihi, antik, kültürel, arkeoloji, sessiz, eğitici, UNESCO",38.3824,38.3621,Düşük,60 dakika
+6,Kanalboyu Caddesi,Malatya,Eğlence,"sosyal, yürüyüş, kafe, genç, akşam, canlı, popüler",38.3480,38.3150,Orta,90 dakika
+7,Sanat Sokağı,Malatya,Kültür,"sanatsal, fotoğrafçılık, sakin, kültürel, mimari, butik, nostaljik",38.3490,38.3100,Ücretsiz,40 dakika
+8,Battalgazi Ulu Camii,Malatya,Tarih,"manevi, tarihi, selçuklu, sessiz, mimari, ibadet, huzurlu",38.4210,38.3650,Ücretsiz,30 dakika
+9,Orduzu Pınarbaşı,Malatya,Doğa,"piknik, gölet, aile, kalabalık, yeşil, mangal, hafta sonu",38.3750,38.3600,Düşük,180 dakika
+10,Malatya Müzesi,Malatya,Tarih,"eğitici, kapalı alan, tarih, sergi, sessiz, kültürel",38.3450,38.3120,Düşük,60 dakika
+11,Beşkonaklar Etnografya Müzesi,Malatya,Kültür,"geleneksel, ev, nostaljik, tarihi, kültürel, sakin",38.3470,38.3090,Düşük,45 dakika
+12,Hürriyet Parkı,Malatya,Doğa,"merkezi, dinlenme, yeşil, kuş sesleri, bank, sakinleşme",38.3510,38.3110,Ücretsiz,30 dakika
+13,Silahtar Mustafa Paşa Kervansarayı,Malatya,Tarih,"tarihi, yapı, taş, fotoğrafçılık, sessiz, eski",38.4200,38.3660,Ücretsiz,40 dakika
+14,Tohma Kanyonu,Malatya,Doğa,"rafting, kanyon, su, macera, doğa, manzaralı, serin",38.5200,37.5000,Orta,120 dakika
+15,Somuncu Baba Türbesi,Malatya,İnanç,"manevi, huzurlu, dini, sessiz, su sesi, kanyon, ziyaret",38.5210,37.5010,Ücretsiz,60 dakika
+16,Ayasofya-i Kebir Camii,İstanbul,Tarih,"mistik, tarihi, büyüleyici, manevi, mimari, ikonik, devasa",41.0082,28.9784,Ücretsiz,45 dakika
+17,Galata Kulesi,İstanbul,Eğlence,"panoramik, romantik, şehir manzarası, tarihi, kalabalık, yüksek, sembol",41.0256,28.9741,Yüksek,60 dakika
+18,Belgrad Ormanı,İstanbul,Doğa,"orman, yeşil, koşu parkuru, oksijen, huzurlu, hafta sonu, spor",41.1790,28.9950,Düşük,180 dakika
+19,Kapalıçarşı,İstanbul,Alışveriş,"kaotik, renkli, tarihi, turistik, labirent, otantik, alışveriş",41.0107,28.9680,Yüksek,90 dakika
+20,Emirgan Korusu,İstanbul,Doğa,"lale bahçesi, boğaz manzaralı, renkli, sakin, piknik, ferah, doğa",41.1065,29.0558,Düşük,120 dakika
+21,Topkapı Sarayı,İstanbul,Tarih,"imparatorluk, lüks, tarihi, müze, geniş, bahçe, osmanlı",41.0115,28.9833,Yüksek,150 dakika
+22,Yerebatan Sarnıcı,İstanbul,Tarih,"gizemli, karanlık, sütunlar, tarihi, su, mitolojik, serin",41.0084,28.9779,Yüksek,45 dakika
+23,Pierre Loti Tepesi,İstanbul,Manzara,"haliç manzarası, çay, romantik, teleferik, nostaljik, sakin",41.0543,28.9333,Orta,60 dakika
+24,İstiklal Caddesi,İstanbul,Eğlence,"kalabalık, alışveriş, yürüyüş, sokak müziği, tramvay, gece hayatı",41.0335,28.9778,Orta,120 dakika
+25,Gülhane Parkı,İstanbul,Doğa,"tarihi park, ağaçlık, sakin, yürüyüş, aile, merkezi",41.0128,28.9808,Ücretsiz,60 dakika
+26,Dolmabahçe Sarayı,İstanbul,Tarih,"görkemli, deniz kenarı, barok, lüks, tarihi, atatürk",41.0392,29.0006,Yüksek,90 dakika
+27,Kız Kulesi,İstanbul,Manzara,"deniz ortası, romantik, efsanevi, ikonik, manzaralı, restoran",41.0211,29.0041,Yüksek,60 dakika
+28,Ortaköy Meydanı,İstanbul,Eğlence,"kumpir, boğaz köprüsü, fotoğraf, canlı, deniz kenarı, genç",41.0472,29.0272,Orta,45 dakika
+29,Balat Sokakları,İstanbul,Kültür,"renkli evler, nostaljik, yokuşlu, fotojenik, kafe, sanat",41.0311,28.9482,Orta,90 dakika
+30,Büyükada,İstanbul,Doğa,"ada, bisiklet, deniz, sessiz, kaçamak, tarihi köşkler",40.8739,29.1287,Orta,240 dakika
+31,Moda Sahili,İstanbul,Eğlence,"genç, çimler, gün batımı, rahat, sosyal, deniz, yürüyüş",40.9838,29.0245,Ücretsiz,120 dakika
+32,Anıtkabir,Ankara,Tarih,"saygın, görkemli, sessiz, duygusal, resmi, geniş alan, anıt",39.9255,32.8369,Ücretsiz,90 dakika
+33,Kuğulu Park,Ankara,Doğa,"romantik, şehir içi, kuşlar, dinlendirici, popüler, kışın güzel",39.9032,32.8601,Ücretsiz,30 dakika
+34,Ankara Kalesi,Ankara,Tarih,"eski ankara, manzaralı, taş sokaklar, sanatsal, nostaljik, yokuşlu",39.9419,32.8647,Düşük,60 dakika
+35,Eymir Gölü,Ankara,Doğa,"göl kenarı, bisiklet, doğa, sessiz, üniversite, spor, kaçamak",39.8267,32.8306,Düşük,150 dakika
+36,Hamamönü,Ankara,Eğlence,"restorasyon, kahve, sokak müziği, akşam gezmesi, otantik, samimi",39.9360,32.8636,Orta,60 dakika
+37,Atakule,Ankara,Manzara,"yüksek, panoramik, sembol, alışveriş, modern, lüks",39.8879,32.8559,Yüksek,45 dakika
+38,Gençlik Parkı,Ankara,Eğlence,"lunapark, havuz, geniş, merkezi, gürültülü, eğlenceli, aile",39.9388,32.8465,Orta,120 dakika
+39,Seğmenler Parkı,Ankara,Doğa,"yokuşlu, yeşil, köpek gezdirme, genç, amfitiyatro, sosyal",39.8942,32.8633,Ücretsiz,60 dakika
+40,Tunalı Hilmi Caddesi,Ankara,Alışveriş,"mağaza, kafe, canlı, trafik, modern, yürüyüş",39.9083,32.8610,Orta,90 dakika
+41,Rahmi Koç Müzesi,Ankara,Kültür,"oyuncak, sanayi, antika, eğitici, nostaljik, koleksiyon",39.9366,32.8617,Orta,75 dakika
+42,Mogan Gölü,Ankara,Doğa,"göl, piknik, sakin, aile, gün batımı, yürüyüş",39.7797,32.7937,Düşük,120 dakika
+43,CerModern,Ankara,Sanat,"sergi, modern sanat, sessiz, entelektüel, etkinlik, ferah",39.9348,32.8447,Orta,60 dakika
+44,Estergon Kalesi,Ankara,Kültür,"tarihi görünüm, yemek, manzaralı, kültürel, etnik",40.0003,32.8638,Orta,60 dakika
+45,Beypazarı Tarihi Evleri,Ankara,Kültür,"geleneksel, konak, alışveriş, yerel, turistik, uzak",40.1682,31.9205,Orta,180 dakika
+46,İzmir Kordon,İzmir,Eğlence,"deniz kenarı, çimler, gün batımı, sosyal, canlı, ferah, rahat",38.4285,27.1362,Ücretsiz,120 dakika
+47,Efes Antik Kenti,İzmir,Tarih,"antik, görkemli, açık hava, sıcak, turistik, dünya mirası, tarih",37.9422,27.3423,Yüksek,180 dakika
+48,Tarihi Asansör,İzmir,Manzara,"romantik, deniz manzaralı, tarihi, nostaljik, fotojenik, keyifli",38.4068,27.1084,Ücretsiz,30 dakika
+49,Alaçatı Sokakları,İzmir,Eğlence,"rüzgarlı, taş evler, lüks, butik, gece hayatı, estetik, popüler",38.2825,26.3768,Yüksek,120 dakika
+50,İnciraltı Kent Ormanı,İzmir,Doğa,"deniz ve orman, mangal, geniş, aile yeri, sakin, yürüyüş",38.4089,27.0583,Ücretsiz,90 dakika
+51,Kemeraltı Çarşısı,İzmir,Alışveriş,"kalabalık, tarihi, ucuz, baharat, hareketli, geleneksel",38.4190,27.1290,Düşük,120 dakika
+52,İzmir Doğal Yaşam Parkı,İzmir,Doğa,"hayvanat bahçesi, geniş, aile, eğitici, doğa, yürüyüş",38.4950,26.9600,Düşük,150 dakika
+53,Şirince Köyü,İzmir,Kültür,"şarap, köy, manzaralı, dar sokaklar, turistik, otantik",37.9420,27.3910,Orta,120 dakika
+54,Saat Kulesi,İzmir,Tarih,"sembol, meydan, tarihi, fotoğraf, kuşlar, merkezi",38.4189,27.1287,Ücretsiz,20 dakika
+55,Çeşme Kalesi,İzmir,Tarih,"manzaralı, deniz, tarihi, müze, rüzgarlı, merkezi",38.3232,26.3025,Düşük,45 dakika
+56,Urla Bağ Yolu,İzmir,Gastronomi,"şarap, bağ, lüks, doğa, sessiz, tadım, gurme",38.3220,26.7640,Yüksek,150 dakika
+57,Seferihisar Sığacık,İzmir,Doğa,"sakin şehir, pazar, kale içi, deniz, huzurlu, organik",38.1960,26.8370,Orta,120 dakika
+58,Karagöl Tabiat Parkı,İzmir,Doğa,"göl, orman, kamp, sessiz, virajlı yol, doğa, huzur",38.5560,27.2150,Düşük,180 dakika
+59,Bostanlı Sahili,İzmir,Eğlence,"basketbol, gün batımı, yürüyüş, kafe, modern, ferah",38.4530,27.0940,Ücretsiz,60 dakika
+60,Kadifekale,İzmir,Manzara,"yüksek, panoramik, tarihi, surlar, rüzgarlı, eski",38.4130,27.1440,Ücretsiz,40 dakika
+61,Düden Şelalesi,Antalya,Doğa,"şelale, serin, mağara, turistik, doğa, su sesi, fotoğraf",36.9647,30.7258,Orta,60 dakika
+62,Konyaaltı Plajı,Antalya,Doğa,"deniz, çakıl, güneş, uzun sahil, kalabalık, yüzme",36.8720,30.6550,Ücretsiz,180 dakika
+63,Kaleiçi,Antalya,Tarih,"dar sokaklar, gece hayatı, tarihi evler, liman, canlı, turistik",36.8841,30.7056,Orta,120 dakika
+64,Aspendos Antik Tiyatrosu,Antalya,Tarih,"tarihi, tiyatro, akustik, görkemli, antik, roma",36.9389,31.1736,Orta,60 dakika
+65,Olympos Antik Kenti,Antalya,Doğa,"deniz, tarih, bungalow, genç, ateş, salaş, doğa",36.3971,30.4754,Düşük,240 dakika
+66,Tahtalı Dağı Teleferik,Antalya,Manzara,"zirve, kar, deniz manzarası, yüksek, pahalı, teleferik",36.5442,30.4468,Yüksek,90 dakika
+67,Köprülü Kanyon,Antalya,Macera,"rafting, nehir, soğuk su, adrenalin, doğa, kanyon",37.1920,31.1830,Orta,180 dakika
+68,Manavgat Şelalesi,Antalya,Doğa,"nehir, piknik, turistik, serin, kalabalık, su",36.8120,31.4550,Düşük,45 dakika
+69,Göreme Açık Hava Müzesi,Nevşehir,Tarih,"peri bacaları, kilise, tarihi, tüf, benzersiz, dünya mirası",38.6430,34.8300,Yüksek,90 dakika
+70,Uçhisar Kalesi,Nevşehir,Manzara,"en yüksek, panoramik, kale, gün batımı, Kapadokya, kaya",38.6300,34.8050,Düşük,45 dakika
+71,Ihlara Vadisi,Aksaray,Doğa,"kanyon, nehir, yürüyüş, kilise, doğa, merdivenli, serin",38.2390,34.3010,Orta,150 dakika
+72,Aşk Vadisi,Nevşehir,Doğa,"gün doğumu, balon izleme, romantik, yürüyüş, peri bacaları",38.6560,34.8230,Ücretsiz,60 dakika
+73,Derinkuyu Yeraltı Şehri,Nevşehir,Tarih,"gizemli, dar tüneller, yeraltı, tarihi, klostrofobik, derin",38.3730,34.7350,Orta,60 dakika
+74,Avanos Çömlek Atölyeleri,Nevşehir,Kültür,"el sanatı, çömlek, kızılırmak, deneyim, sanat, alışveriş",38.7180,34.8450,Ücretsiz,60 dakika
+75,Balon Turu,Nevşehir,Macera,"uçuş, pahalı, gün doğumu, manzara, unutulmaz, Kapadokya",38.6430,34.8300,Yüksek,60 dakika
+76,Yedigöller Milli Parkı,Bolu,Doğa,"sonbahar, göl, kamp, orman, sessiz, fotoğrafçılık, renkli",40.9420,31.7450,Düşük,240 dakika
+77,Abant Gölü,Bolu,Doğa,"göl, fayton, kışın kar, piknik, sakin, doğa",40.6050,31.2780,Düşük,120 dakika
+78,Safranbolu Evleri,Karabük,Tarih,"osmanlı, mimari, lokum, tarihi, sokak, UNESCO",41.2500,32.6900,Ücretsiz,90 dakika
+79,Sümela Manastırı,Trabzon,Tarih,"dağ yamacı, sisli, tarihi, manastır, orman, ikonik",40.6900,39.6500,Orta,90 dakika
+80,Uzungöl,Trabzon,Doğa,"göl, dağ, yeşil, turistik, yağmurlu, kalabalık",40.6200,40.2900,Orta,60 dakika
+81,Ayder Yaylası,Rize,Doğa,"yayla, şelale, yeşil, sis, kaplıca, tulum",40.9500,41.1000,Orta,120 dakika
+82,Fırtına Deresi,Rize,Macera,"zipline, rafting, nehir, hırçın su, köprü, doğa",41.0200,40.9900,Orta,45 dakika
+83,İshak Paşa Sarayı,Ağrı,Tarih,"doğu masalı, saray, manzaralı, tarihi, izole, görkemli",39.5200,44.1300,Düşük,60 dakika
+84,Akdamar Adası,Van,Tarih,"ada, kilise, göl manzarası, badem ağacı, tarihi, tekne",38.3400,43.0300,Düşük,90 dakika
+85,Balıklıgöl,Şanlıurfa,İnanç,"balıklar, kutsal, tarihi, cami, sıcak, mistik",37.1500,38.7800,Ücretsiz,45 dakika
+86,Göbeklitepe,Şanlıurfa,Tarih,"tarihin sıfır noktası, antik, gizemli, arkeoloji, tapınak, UNESCO",37.2230,38.9220,Orta,60 dakika
+87,Nemrut Dağı,Adıyaman,Tarih,"heykeller, gün doğumu, zirve, soğuk, antik, kommagene",37.9800,38.7400,Orta,120 dakika
+88,Zeugma Mozaik Müzesi,Gaziantep,Kültür,"mozaik, çingene kızı, sanat, müze, tarih, kapalı",37.0750,37.3800,Orta,90 dakika
+89,Bakırcılar Çarşısı,Gaziantep,Alışveriş,"el sanatı, sesli, tarihi, baharat, baklava, otantik",37.0620,37.3830,Ücretsiz,60 dakika
+90,Salda Gölü,Burdur,Doğa,"beyaz kum, turkuaz, göl, maldivler, fotoğraf, doğa",37.5500,29.6800,Ücretsiz,60 dakika
+91,Pamukkale Travertenleri,Denizli,Doğa,"beyaz, termal su, antik havuz, turistik, sağlık, fotoğraf",37.9250,29.1200,Orta,120 dakika
+92,Hierapolis Antik Kenti,Denizli,Tarih,"tiyatro, antik, mezarlık, geniş, tarih, yürüyüş",37.9270,29.1250,Düşük,90 dakika
+93,Eskişehir Odunpazarı,Eskişehir,Kültür,"renkli evler, müze, cam, sanat, tarihi, sokak",39.7600,30.5200,Ücretsiz,90 dakika
+94,Sazova Parkı,Eskişehir,Eğlence,"masal şatosu, korsan gemisi, aile, park, geniş, modern",39.7660,30.4850,Düşük,120 dakika
+95,Porsuk Çayı,Eskişehir,Eğlence,"gondol, nehir, genç, kafe, avrupa havası, merkezi",39.7700,30.5100,Ücretsiz,60 dakika
+96,Mevlana Müzesi,Konya,İnanç,"türbe, manevi, tasavvuf, semazen, yeşil kubbe, huzur",37.8700,32.5050,Ücretsiz,45 dakika
+97,Kelebekler Vadisi,Muğla,Doğa,"izole, deniz, kanyon, kelebek, manzara, tekne",36.4900,29.1300,Ücretsiz,120 dakika
+98,Ölüdeniz,Muğla,Doğa,"plaj, yamaç paraşütü, turkuaz, popüler, deniz, manzara",36.5500,29.1100,Ücretsiz,180 dakika
+99,Bodrum Kalesi,Muğla,Tarih,"kale, su altı müzesi, deniz, manzaralı, tarihi, merkezi",37.0300,27.4300,Orta,60 dakika
+100,Cumalıkızık,Bursa,Kültür,"köy, taş sokak, kahvaltı, tarihi, dizi seti, osmanlı",40.1750,29.1700,Ücretsiz,90 dakika
