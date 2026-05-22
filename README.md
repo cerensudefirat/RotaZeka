@@ -8,15 +8,11 @@ GeoTicket, kullanıcıların etkinlikleri keşfedebildiği, konum bazlı check-i
 - .NET
 - ASP.NET Core Web API
 - Entity Framework Core
-- Firebase / Firestore bağlantıları
 - REST API
 
 ### Mobile
 - Flutter
 - Dart
-- Firebase Authentication
-- Cloud Firestore
-- Firebase Storage
 - Google Maps
 - Camera / Gallery işlemleri
 
